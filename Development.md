@@ -7,4 +7,5 @@
 4. Pull latest changes to avoid building everything from scratch
    - `docker pull --platform linux/arm/v6 bluerobotics/companion-core:master`
 5. Build it
+   - Be aware that crosscompiling the **core image** will take some time in a good computer.
    - `docker buildx build --platform linux/arm/v6 . -t user/companion-core --push --output type=registry --progress=plain`
