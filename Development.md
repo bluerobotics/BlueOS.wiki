@@ -1,6 +1,8 @@
 1. Install docker
 2. Install docker buildx
 3. Enable docker experimental features
+   - You can check that with `docker version`
+   - For more information [check here](https://github.com/docker/cli/blob/master/experimental/README.md)
 4. Pull latest changes to avoid building everything from scratch
    - `docker pull --platform linux/arm/v6 bluerobotics/companion-core:master`
 5. Build it
