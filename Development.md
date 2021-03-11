@@ -15,3 +15,4 @@
 
 ## Know problems
 Is know that qemu-arm-static version 5.2.0 has DNS problems, so git clone step may fail, for more information check [this builx issue](https://github.com/docker/buildx/issues/528).
+- Check qemu-arch-extra
