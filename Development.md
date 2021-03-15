@@ -13,6 +13,14 @@
    - Be aware that crosscompiling the **core image** will take some time in a good computer.
    - `docker buildx build --platform linux/arm/v6 . -t user/companion-core --push --output type=registry --progress=plain`
 
+## Running manually
+1. Pull the image
+    - `sudo docker pull bluerobotics/companion-core:master`
+2. Run it detached
+    - `sudo docker run -d bluerobotics/companion-core:master`
+3. Go inside the matrix
+    - `sudo docker exec -it $(sudo docker ps -q) /usr/bin/tmux`
+
 ## Know problems
 Is know that qemu-arm-static version 5.2.0 has DNS problems, so git clone step may fail, for more information check [this builx issue](https://github.com/docker/buildx/issues/528).
 - Check qemu-arch-extra
