@@ -1,5 +1,5 @@
 # Endpoint style
-An endpoint should follow the `snake_case` convention. The languages and code style used in the project already follows this convention.
+An endpoint and payload variables should follow the `snake_case` convention. The languages and code style used in the project already follows this convention.
 
 # Delete
 A delete endpoint should only accept the method **DELETE** and follow the format:
