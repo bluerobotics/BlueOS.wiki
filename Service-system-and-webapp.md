@@ -6,10 +6,10 @@ Standard used to register any service running inside companion.
 The running service should provide an HTTP server with a specific path and content requirement or communicate with the helper service to register itself through the REST API.
 
 ### REST API method
-The service can also register itself with the **helper service** through the REST API, where it can send the [service metadata](2) to `/register_service`.
+The service can also register itself with the **helper service** through the REST API, where it can send the [service metadata][2] to `/register_service`.
 
 ### HTTP server method
-The endpoint should provide the path `/companion_service_metadata.json`, where it should contains the same payload described in the [service description metadata](2).
+The endpoint should provide the path `/companion_service_metadata.json`, where it should contains the same payload described in the [service description metadata][2].
 
 Companion will find the service automatically and fetch the metadata file to register the service automatically.
 
