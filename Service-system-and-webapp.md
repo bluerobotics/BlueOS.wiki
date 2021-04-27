@@ -46,4 +46,4 @@ Companion WebApp is the web user interface for the companion computer as a [PWA 
 - Support to user made widgets
 
 [1]: #companion-service-specification
-[1]: #service-description-metadata
+[2]: #service-description-metadata
