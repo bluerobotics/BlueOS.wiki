@@ -16,3 +16,9 @@ Where `something_id` is an unique identifier.
   - Adding or registering something new should only accept POST
   - An informative endpoint should only accept GET.
 - If an endpoint deletes or adds something, it should return as payload the new content.
+
+# Backup
+Every service should provide a `/backup` endpoint, used for saving and loading settings externally.
+This endpoint should accept at least a `GET` and a `POST` route, for saving and loading, respectively.
+The `GET` endpoint should respond with a JSON formatted string that, when sent to the `POST` route,
+should be loaded without modifications.
