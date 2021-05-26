@@ -1,25 +1,27 @@
 # How to build
 1. Install docker
    - Each operating system has a different way, but it's recommended to install the latest version, check the [docker installation instructions](https://docs.docker.com/get-docker/).
-2. Install [docker buildx](https://docs.docker.com/buildx/working-with-buildx/)
-3. Enable docker experimental features
+
+## Build with buildx
+1. Install [docker buildx](https://docs.docker.com/buildx/working-with-buildx/)
+2. Enable docker experimental features
    - You can check that with `docker version`
    - For more information check [docker experimental README](https://github.com/docker/cli/blob/master/experimental/README.md)
-4. Create a node to for armv6 with the correct configuration
-   - ` docker buildx create --use --platform=linux/arm/v6 --buildkitd-flags '--allow-insecure-entitlement network.host --allow-insecure-entitlement security.insecure' --name arm-builder`
-5. Pull latest changes to avoid building everything from scratch
-   - `docker pull --platform linux/arm/v6 bluerobotics/companion-core:master`
+3. Create a node to for armv7 with the correct configuration
+   - ` docker buildx create --use --platform=linux/arm/v7 --buildkitd-flags '--allow-insecure-entitlement network.host --allow-insecure-entitlement security.insecure' --name arm-builder`
+4. Pull latest changes to avoid building everything from scratch
+   - `docker pull --platform linux/arm/v7 bluerobotics/companion-core:master`
 6. Build it
    - Be aware that crosscompiling the **core image** will take some time in a good computer.
-   - `docker buildx build --platform linux/arm/v6 . -t user/companion-core --push --output type=registry --progress=plain`
+   - `docker buildx build --platform linux/arm/v7 . -t yourdockerhubuser/companion-core:yournewtag --push --output type=registry --progress=plain`
 
-## Running manually
-1. Pull the image
-    - `sudo docker pull bluerobotics/companion-core:master`
-2. Run it detached
-    - `sudo docker run -d bluerobotics/companion-core:master`
-3. Go inside the matrix
-    - `sudo docker exec -it $(sudo docker ps -q) /usr/bin/tmux`
+## Build with regular docker build (to run in the local machine)
+1. `docker build . -t yourdockerhubuser/companion-core:yournewtag`
+
+# Run the newly built image
+1. Navigate to http://localhost:8081 and the new tag should show in VersionChooser
+
+
 
 ## Know problems
 Is know that qemu-arm-static version 5.2.0 has DNS problems, so git clone step may fail, for more information check [this builx issue](https://github.com/docker/buildx/issues/528).
