@@ -1,6 +1,7 @@
 # How to build
 1. Install docker
    - Each operating system has a different way, but it's recommended to install the latest version, check the [docker installation instructions](https://docs.docker.com/get-docker/).
+   - Make sure you follow the instructions to [manage docker as a non-root-user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user).
 
 ## Build with buildx
 1. Install [docker buildx](https://docs.docker.com/buildx/working-with-buildx/)
