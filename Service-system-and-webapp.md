@@ -1,5 +1,32 @@
 # Companion
 
+## Core services:
+The Core container has several services intended to support main companion features from ground:
+
+- ### [Version Chooser](http://companion.local/version-chooser)
+    - Allows control of running version of companion-core
+
+- ### [Mavlink Camera Manager](http://companion.local/mavlink-camera-manager)
+    - Extensible cross-platform camera server that provides a RTSP service for sharing video stream and a MAVLink camera protocol compatible API to configure ground control stations (E.g: QGroundControl).
+
+- ### [linux2rest](http://companion.local/system-information)
+    - Provides live system information
+
+- ### [mavlink2rest](http://companion.local/mavlink2rest)
+    - Provides live mavlink information
+
+- ### [Ardupilot Manager](http:///ardupilot-manager)
+    - Allow management of autopilot, such as adding/removing endpoints
+
+- ### [Terminal](http://companion.local/terminal)
+    - Provides a web terminal for system control
+
+- ### [Wifi Manager](http://companion.local/wifi-manager)
+    - Allows wifi management through a web interface
+
+- ### [Cable Guy](http://companion.local/cable-guy)
+    - Allows ethernet management through a web interface
+
 ## Companion service specification
 
 Standard used to register any service running inside companion.
