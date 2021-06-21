@@ -22,7 +22,13 @@
 # Run the newly built image
 1. Navigate to http://localhost:8081 and the new tag should show in VersionChooser
 
+# Frontend
+1. To develop the frontend first [install yarn](https://classic.yarnpkg.com/en/docs/install) on your system.
+2. Go to the frontend folder with `cd core/frontend`
+3. Install the necessary packages with `yarn install`
+4. Now just do your changes and try them with `yarn serve`
 
+You can also lint your code anytime with `yarn lint`
 
 ## Know problems
 Is know that qemu-arm-static version 5.2.0 has DNS problems, so git clone step may fail, for more information check [this builx issue](https://github.com/docker/buildx/issues/528).
