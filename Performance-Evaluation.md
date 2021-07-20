@@ -1,4 +1,4 @@
-Setting `sched_debug` to 2 enables periodic outputs like this:
+Setting `sched_debug` to 2 enables periodic (Every 10 s) outputs like this:
 
 ```
 APM: PERF: 37/4000 [4941:917] F=393Hz sd=102 Ex=0
