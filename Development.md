@@ -22,6 +22,9 @@
 # Run the newly built image
 1. Navigate to http://localhost:8081 and the new tag should show in VersionChooser
 
+# Access docker terminal
+You can access it via: `sudo docker exec -it companion-core /usr/bin/tmux`
+
 # Frontend
 1. To develop the frontend first [install yarn](https://classic.yarnpkg.com/en/docs/install) on your system.
 2. Go to the frontend folder with `cd core/frontend`
