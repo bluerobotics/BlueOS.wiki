@@ -1,3 +1,10 @@
+# Style-guide
+## Frontend
+1. Code-style
+    - Code-style is defined on the `eslint` configuration file. What passes it is considered valid. New rules can/will come with time.
+2. Files-naming
+    - Vue files use PascalCase while other files (e.g.: .ts) uses camel_case.
+
 # How to build
 1. Install docker
    - Each operating system has a different way, but it's recommended to install the latest version, check the [docker installation instructions](https://docs.docker.com/get-docker/).
