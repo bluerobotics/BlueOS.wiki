@@ -2,6 +2,7 @@
 ## Frontend
 1. Code-style
     - Code-style is defined on the `eslint` configuration file. What passes it is considered valid. New rules can/will come with time.
+    - Exception to the rule above are variables names. While all other identifiers should follow the [Google Javascript conventions](https://google.github.io/styleguide/jsguide.html#naming), variables should use snake_case, to make them compatible with external APIs. 
 2. Files-naming
     - Vue files use PascalCase while other files (e.g.: .ts) uses camel_case.
 
