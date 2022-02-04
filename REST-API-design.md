@@ -10,7 +10,7 @@ Where `something_id` is an unique identifier.
 
 # How to ensure a good API design
 - Use the proper return code, E.g: Ok, NotFound, NotAcceptable and etc.
-- Ensure that the content type is correct: `application/json`, `text/plain`, `text/xml and etc.
+- Ensure that the content type is correct: `application/json`, `text/plain`, `text/xml` and etc.
 - Register the endpoint with the correct methods:
   - Removing something or deleting should only accept DELETE method.
   - Adding or registering something new should only accept POST
