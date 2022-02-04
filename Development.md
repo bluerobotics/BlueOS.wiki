@@ -22,7 +22,7 @@
    - `docker pull --platform linux/arm/v7 bluerobotics/companion-core:master`
 6. Build it
    - Be aware that crosscompiling the **core image** will take some time in a good computer.
-   - `docker buildx build --platform linux/arm/v7 . -t yourdockerhubuser/companion-core:yournewtag --push --output type=registry --progress=plain`
+   - `docker buildx build --platform linux/arm/v7 . -t yourdockerhubuser/companion-core:yournewtag --push --build-arg VUE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
 
 ## Build with regular docker build (to run in the local machine)
 1. `docker build . -t yourdockerhubuser/companion-core:yournewtag`
