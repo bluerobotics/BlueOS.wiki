@@ -3,20 +3,35 @@
 ## Core services:
 The Core container has several services intended to support main companion features from ground:
 
-- ### [Ardupilot Manager](http:///ardupilot-manager)
+- ### [Ardupilot Manager](http://companion.local/autopilot/general)
     - Allow management of autopilot, such as adding/removing endpoints
 
-- ### [Cable Guy](http://companion.local/cable-guy)
+- ### [Bridget](http://companion.local/tools/bridges)
+    - Allow connection between serial interfaces and UDP endpoints
+
+- ### [Cable Guy](http://companion.local/tools/available-services)
     - Allows ethernet management through a web interface
 
-- ### [linux2rest](http://companion.local/system-information)
+- ### [Commander](http://companion.local/tools/available-services)
+    - Helper service that allows abstraction over linux commands (internal use only)
+
+- ### [File Browser](http://companion.local/tools/filebrowser)
+    - Allow access to a web file manager
+
+- ### [linux2rest](http://companion.local/tools/system-information)
     - Provides live system information
 
-- ### [mavlink2rest](http://companion.local/mavlink2rest)
+- ### [mavlink2rest](http://companion.local/tools/available-services)
     - Provides live mavlink information
 
-- ### [Mavlink Camera Manager](http://companion.local/mavlink-camera-manager)
+- ### [Mavlink Camera Manager](http://companion.local/autopilot/videomanager)
     - Extensible cross-platform camera server that provides a RTSP service for sharing video stream and a MAVLink camera protocol compatible API to configure ground control stations (E.g: QGroundControl).
+
+- ### [NMEA Injector](http://companion.local/tools/nmea-injector)
+    - Allow to add endpoints for NMEA source
+
+- ### [Ping Service](http://companion.local/tools/available-services)
+    - Allow Ping information via REST API
 
 - ### [Terminal](http://companion.local/terminal)
     - Provides a web terminal for system control
