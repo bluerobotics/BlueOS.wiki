@@ -1,7 +1,7 @@
-# Companion
+# BlueOS
 
 ## Core services:
-The Core container has several services intended to support main companion features from ground:
+The Core container has several services intended to support main companion computer features from ground:
 
 - ### [Ardupilot Manager](http://companion.local/autopilot/general)
     - Allow management of autopilot, such as adding/removing endpoints
@@ -43,21 +43,21 @@ The Core container has several services intended to support main companion featu
     - Allows wifi management through a web interface
 
 
-## Companion service specification
+## BlueOS service specification
 
-Standard used to register any service running inside companion.
+Standard used to register any service running inside BlueOS.
 The running service should provide an HTTP server with a specific path and content requirement, or communicate with the helper service to register itself through the REST API.
 
 ### HTTP server method [Preferential method]
-The endpoint should provide the path `/companion_service_metadata.json`, where it should contains the same payload described in the [service description metadata][2].
+The endpoint should provide the path `/blueos_service_metadata.json`, where it should contains the same payload described in the [service description metadata][2].
 
-Companion will find the service automatically and fetch the metadata file to register the service automatically.
+BlueOS will find the service automatically and fetch the metadata file to register the service automatically.
 
 ### REST API method
 The service can also register itself with the **helper service** through the REST API, where it can send the [service metadata][2] to `/register_service`.
 
 ## Service description metadata
-A structure that describes the necessary information for a service to be used inside companion infrastructure.
+A structure that describes the necessary information for a service to be used inside BlueOS infrastructure.
 
 ```json
 {
@@ -73,13 +73,13 @@ A structure that describes the necessary information for a service to be used in
 
 # WebApp
 
-Companion WebApp is the web user interface for the companion computer as a [PWA application](https://en.wikipedia.org/wiki/Progressive_web_application).
+BlueOS WebApp is the web user interface for the companion computer as a [PWA application](https://en.wikipedia.org/wiki/Progressive_web_application).
 
 ## Capabilities
 - Manage the ROV and Companion computer system
-- Able to register any service that follows the [companion service specification][1]
+- Able to register any service that follows the [Blueos service specification][1]
 - Support service specific widgets [WIP]
 - Support to user made widgets [WIP]
 
-[1]: #companion-service-specification
+[1]: #blueos-service-specification
 [2]: #service-description-metadata
