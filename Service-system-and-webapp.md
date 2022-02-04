@@ -48,33 +48,26 @@ The Core container has several services intended to support main companion featu
 Standard used to register any service running inside companion.
 The running service should provide an HTTP server with a specific path and content requirement or communicate with the helper service to register itself through the REST API.
 
-### REST API method
-The service can also register itself with the **helper service** through the REST API, where it can send the [service metadata][2] to `/register_service`.
-
-### HTTP server method
+### HTTP server method [Preferential method]
 The endpoint should provide the path `/companion_service_metadata.json`, where it should contains the same payload described in the [service description metadata][2].
 
 Companion will find the service automatically and fetch the metadata file to register the service automatically.
+
+### REST API method
+The service can also register itself with the **helper service** through the REST API, where it can send the [service metadata][2] to `/register_service`.
 
 ## Service description metadata
 A structure that describes the necessary information for a service to be used inside companion infrastructure.
 
 ```json
-name: "Service name"
-description: "A small description about the service",
-icon: "Icon URL",
-company: "Company Name",
-version: "1.2.0", // Semantic Versioning format
-webpage: "Webpage URL",
-api: "API URL",
-webapp: {
-    service_page: "Service page vue component URL",
-    widgets: [
-        {
-            name: "Widget name",
-            component: "Vue component URL",
-        }
-    ]
+{
+    "name": "Service name",
+    "description": "A small description about the service",
+    "icon": "SVG icon relative URL path",
+    "company": "Company Name",
+    "version": "1.2.0", // Semantic Versioning format
+    "webpage": "Webpage URL",
+    "api": "API URL endpoint (if available)",
 }
 ```
 
