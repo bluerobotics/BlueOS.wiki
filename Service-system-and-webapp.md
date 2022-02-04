@@ -46,7 +46,7 @@ The Core container has several services intended to support main companion featu
 ## Companion service specification
 
 Standard used to register any service running inside companion.
-The running service should provide an HTTP server with a specific path and content requirement or communicate with the helper service to register itself through the REST API.
+The running service should provide an HTTP server with a specific path and content requirement, or communicate with the helper service to register itself through the REST API.
 
 ### HTTP server method [Preferential method]
 The endpoint should provide the path `/companion_service_metadata.json`, where it should contains the same payload described in the [service description metadata][2].
@@ -78,8 +78,8 @@ Companion WebApp is the web user interface for the companion computer as a [PWA 
 ## Capabilities
 - Manage the ROV and Companion computer system
 - Able to register any service that follows the [companion service specification][1]
-- Support service specific widgets
-- Support to user made widgets
+- Support service specific widgets [WIP]
+- Support to user made widgets [WIP]
 
 [1]: #companion-service-specification
 [2]: #service-description-metadata
