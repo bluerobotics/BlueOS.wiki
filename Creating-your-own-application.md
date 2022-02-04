@@ -25,14 +25,14 @@ The base image contains a series of helpful development tools and libraries:
     - watch
     - wget
 
-## Application requirements
+# Application requirements
 
 - The services running inside the docker should use the minimum amount of CPU necessary
 - The docker should provide an HTTP server running in a public available port
 - The HTTP server should provide the necessary information described on the [service system and webapp](Service-system-and-webapp)
 - If the server provide a REST API, it should follow the project [REST API design](REST-API-design)
 
-## Creating a compatible docker image
+# Creating a compatible docker image
 
 **TODO**
 
