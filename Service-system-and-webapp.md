@@ -28,7 +28,13 @@ The Core container has several services intended to support main companion compu
     - Extensible cross-platform camera server that provides a RTSP service for sharing video stream and a MAVLink camera protocol compatible API to configure ground control stations (E.g: QGroundControl).
 
 - ### [NMEA Injector](http://companion.local/tools/nmea-injector)
-    - Allow to add endpoints for NMEA source
+    - Allow forwarding NMEA messages from UDP and TCP sources to Mavlink, through custom endpoints;
+    - Currently supports the following NMEA devices:
+      - GPS:
+        - Following GPS sentence types are currently supported: "GGA", "RMC", "GLL" and "GNS";
+        - All sentence types include "lat" and "lon" fields;
+        - GGA also includes "hdop", "alt" and "satellites_visible";
+        - GNS also includes "hdop", and "satellites_visible";
 
 - ### [Ping Service](http://companion.local/tools/available-services)
     - Allow Ping information via REST API
