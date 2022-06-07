@@ -19,19 +19,20 @@
 3. Create a node to for armv7 with the correct configuration
    - ` docker buildx create --use --platform=linux/arm/v7 --buildkitd-flags '--allow-insecure-entitlement network.host --allow-insecure-entitlement security.insecure' --name arm-builder`
 4. Pull latest changes to avoid building everything from scratch
-   - `docker pull --platform linux/arm/v7 bluerobotics/companion-core:master`
+   - `docker pull --platform linux/arm/v7 bluerobotics/blueos-core:master`
+5. Go inside the core folder
 6. Build it
    - Be aware that crosscompiling the **core image** will take some time in a good computer.
-   - `docker buildx build --allow security.insecure --platform linux/arm/v7 . -t yourdockerhubuser/companion-core:yournewtag --push --build-arg VUE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
+   - `docker buildx build --allow security.insecure --platform linux/arm/v7 . -t yourdockerhubuser/blueos-core:yournewtag --push --build-arg VUE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
 
 ## Build with regular docker build (to run in the local machine)
-1. `docker build . -t yourdockerhubuser/companion-core:yournewtag`
+1. `docker build . -t yourdockerhubuser/blueos-core:yournewtag`
 
 # Run the newly built image
 1. Navigate to http://localhost:8081 and the new tag should show in VersionChooser
 
 # Access docker terminal
-You can access it via: `sudo docker exec -it companion-core /usr/bin/tmux`
+You can access it via: `sudo docker exec -it blueos-core /usr/bin/tmux`
 
 # Frontend
 1. To develop the frontend first [install yarn](https://classic.yarnpkg.com/en/docs/install) on your system.
