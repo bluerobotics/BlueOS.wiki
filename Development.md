@@ -26,11 +26,8 @@
    - `docker buildx build --allow security.insecure --platform linux/arm/v7 . -t yourdockerhubuser/blueos-core:yournewtag --push --build-arg VUE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
    > You can replace `yournewtag` with `$(git rev-parse --abbrev-ref HEAD)` to create images based on your development branch name
 
-## Build with regular docker build (to run in the local machine)
-1. `docker build . -t yourdockerhubuser/blueos-core:yournewtag`
-
 # Run the newly built image
-1. Navigate to http://localhost:8081 and the new tag should show in VersionChooser
+1. Navigate to http://blueos.local:8081 and the new tag should show in VersionChooser when using your remote name
 
 # Access docker terminal
 You can access it via: `sudo docker exec -it blueos-core /usr/bin/tmux`
