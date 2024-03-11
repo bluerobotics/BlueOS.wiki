@@ -23,7 +23,7 @@
 5. Go inside the core folder
 6. Build it
    - Be aware that crosscompiling the **core image** will take some time in a good computer.
-   - `docker buildx build --allow security.insecure --platform linux/arm/v7 . -t yourdockerhubuser/blueos-core:yournewtag --push --build-arg VUE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
+   - `docker buildx build --allow security.insecure --platform linux/arm/v7 . -t yourdockerhubuser/blueos-core:yournewtag --push --build-arg VITE_APP_GIT_DESCRIBE=$(git describe --long --always --dirty --all) --output type=registry --progress=plain`
    > You can replace `yournewtag` with `$(git rev-parse --abbrev-ref HEAD)` to create images based on your development branch name
 
 # Run the newly built image
