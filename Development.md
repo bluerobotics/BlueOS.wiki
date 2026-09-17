@@ -43,3 +43,24 @@ You can also lint your code anytime with `yarn lint`
 ## Know problems
 Is know that qemu-arm-static version 5.2.0 has DNS problems, so git clone step may fail, for more information check [this builx issue](https://github.com/docker/buildx/issues/528).
 - Check qemu-arch-extra
+
+
+# Improve your development flow
+
+You can build BlueOS locally in the development machine and upload to the BlueOS computer with:
+
+```sh
+docker buildx build --platform linux/arm64/v8 \
+  --build-arg GIT_DESCRIBE_TAGS="$(git describe --tags --long --always)" \
+  --build-arg VITE_APP_GIT_DESCRIBE="$(git describe --long --always --dirty --all)" \
+  --tag developer_name/blueos-core:dev-tag \
+  --file core/Dockerfile --output type=docker,dest=/tmp/dev-tag-arm64.tar ./core \
+  && docker -H tcp://BLUEOS_IP:2375 load -i /tmp/dev-tag-arm64.tar
+```
+
+You can also do changes in the running BlueOS Version and commit a new BlueOS Version to share with others if necessary.
+
+```sh
+docker container ls
+docker commit CONTAINER_ID DEV_USER/blueos-core:DEV_TAG
+``` 
